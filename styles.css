@@ -12,9 +12,14 @@ a:hover{color:#004f9e}
 /* 첫 화면 */
 .intro{padding-block:clamp(40px,6vw,72px) clamp(28px,4vw,40px)}
 .intro h1{margin:0;font-size:clamp(28px,3.4vw,40px);line-height:1.3;letter-spacing:-.025em;font-weight:750}
-.intro p{margin:10px 0 0;font-size:18px;color:var(--sub);text-wrap:pretty}
-.text-links{display:flex;flex-wrap:wrap;column-gap:4px;margin:10px 0 0 -12px}
-.text-links a,.site-footer a,.site-header a,.case-end a{display:inline-flex;align-items:center;min-height:48px;padding:0 12px;font-weight:500}
+.intro p{margin:8px 0 0;font-size:20px;line-height:1.5;text-wrap:balance}
+.contact{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.contact a{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 20px;border:1px solid #c7c7cc;border-radius:12px;color:var(--ink);font-weight:600;text-decoration:none}
+.contact a:hover{color:var(--ink);background:var(--soft)}
+.contact a.github{border-color:var(--ink);background:var(--ink);color:#fff}
+.contact a.github:hover{background:#3a3a3c;color:#fff}
+.contact svg{flex:none;width:20px;height:20px}
+.site-footer a,.site-header a,.case-end a{display:inline-flex;align-items:center;min-height:48px;padding:0 12px;font-weight:500}
 .section-title{margin:0 0 20px;font-size:15px;font-weight:600;color:var(--sub)}
 
 /* 프로젝트 카드 */
@@ -22,7 +27,6 @@ a:hover{color:#004f9e}
 .card{position:relative;display:flex;flex-direction:column;gap:6px;min-width:0}
 .shots{display:flex;align-items:center;justify-content:center;gap:clamp(8px,1.6vw,14px);width:100%;aspect-ratio:4/3;padding:0 16px;overflow:hidden;border-radius:16px;background:var(--soft)}
 .shots img{flex:0 1 31%;width:31%;max-width:132px;min-width:0;height:auto;aspect-ratio:.47;object-fit:contain;object-position:top;background:#fff;border:1px solid var(--line);border-radius:14px}
-.shots-empty{color:var(--sub);font-size:15px}
 .shots-photo{padding:0}
 .shots-photo img{flex:1;width:100%;max-width:none;height:100%;aspect-ratio:auto;object-fit:cover;object-position:center;border:0;border-radius:0}
 .card h3{margin:12px 0 0;font-size:21px;line-height:1.4;letter-spacing:-.02em}
