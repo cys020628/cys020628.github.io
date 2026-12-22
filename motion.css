@@ -1,0 +1,48 @@
+/* 프로필 사진 */
+.intro-top{display:flex;align-items:center;justify-content:space-between;gap:40px}
+.intro-text{min-width:0}
+.profile{flex:none;width:160px;height:160px;border-radius:28px;object-fit:cover;border:1px solid var(--line)}
+@media(max-width:600px){
+  .intro-top{flex-direction:column-reverse;align-items:flex-start;gap:16px}
+  .profile{width:88px;height:88px;border-radius:20px}
+}
+
+/* 엘리베이터 층 표시 예시 그림 */
+.lcd{display:flex;flex-direction:column;align-items:center;gap:10px}
+.lcd-panel{display:flex;flex-direction:column;align-items:center;gap:8px;width:168px;padding:16px 0 14px;border-radius:18px;background:#111216;color:#fff}
+.lcd-arrow{width:22px;height:16px;fill:#7ab8ff}
+.lcd-num{display:flex;align-items:flex-end;gap:4px;font-size:72px;font-weight:700;line-height:1;font-variant-numeric:tabular-nums}
+.lcd-window{display:block;width:1.3ch;height:1em;overflow:hidden;text-align:center}
+.lcd-strip{display:block;transform:translateY(-4em)}
+.lcd-strip span{display:block;height:1em}
+.lcd-num small{font-size:16px;font-weight:600;padding-bottom:8px}
+.lcd-state{margin-top:4px;padding:3px 12px;border-radius:8px;background:var(--accent);font-size:13px;font-weight:600}
+.lcd.arrived .lcd-arrow{opacity:0}
+.lcd.arrived .lcd-state{background:#2c2e35}
+.lcd-note{font-size:13px;color:var(--sub)}
+@media(max-width:420px){.lcd-panel{width:136px;gap:4px;padding:10px 0}.lcd-num{font-size:52px}.lcd-num small{font-size:14px;padding-bottom:5px}}
+
+/* 움직임: '동작 줄이기'를 켠 기기에는 적용하지 않는다 */
+@media(prefers-reduced-motion:no-preference){
+  .profile{animation:settle .6s cubic-bezier(.2,.8,.2,1) both}
+  @keyframes settle{from{opacity:0;transform:translateY(12px) scale(1.06)}}
+
+  /* 카드의 앱 화면: 겹쳐 있다가 제자리로 펼쳐진다 (JS가 켜졌을 때만) */
+  .motion .shots img{transition:transform .75s cubic-bezier(.2,.8,.2,1),translate .25s ease}
+  .motion .shots:not(.in) img:nth-child(1):nth-last-child(3){transform:translateX(calc(100% + clamp(8px,1.6vw,14px))) rotate(-7deg)}
+  .motion .shots:not(.in) img:nth-child(2):nth-last-child(2){position:relative;z-index:1;transform:scale(1.04)}
+  .motion .shots:not(.in) img:nth-child(3):nth-last-child(1){transform:translateX(calc(-100% - clamp(8px,1.6vw,14px))) rotate(7deg)}
+  .motion .shots:not(.in) img:nth-child(1):nth-last-child(2){transform:translateX(calc(50% + clamp(4px,.8vw,7px))) rotate(-6deg)}
+  .motion .shots:not(.in) img:nth-child(2):nth-last-child(1){transform:translateX(calc(-50% - clamp(4px,.8vw,7px))) rotate(6deg)}
+
+  .lcd-strip{transition:transform .32s cubic-bezier(.3,.7,.3,1)}
+  .lcd-state{transition:background-color .3s}
+  .lcd-arrow{transition:opacity .3s}
+
+  /* 올리기 · 초점 · 누르기 */
+  .shots img,.lcd-panel{transition:translate .25s ease}
+  .card:has(h3 a:focus-visible) .shots img,.card:has(h3 a:focus-visible) .lcd-panel{translate:0 -6px}
+  @media(hover:hover){.card:hover .shots img,.card:hover .lcd-panel{translate:0 -6px}}
+  .card{transition:scale .15s ease}
+  .card:active{scale:.99}
+}
