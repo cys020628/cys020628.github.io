@@ -17,6 +17,7 @@ html.sheet-open{overflow:hidden}
 .shot-zoom{flex:none;width:var(--w,230px);padding:0;border:0;border-radius:14px;background:none;cursor:zoom-in;scroll-snap-align:center}
 .shot-zoom img{display:block;width:100%;height:auto;aspect-ratio:.47;object-fit:contain;object-position:top;background:#fff;border:1px solid var(--line);border-radius:14px}
 .sheet-screens.three{--w:182px}
+.sheet-screens.store img{aspect-ratio:9/16}
 .sheet-screens.photo .shot-zoom{width:100%}
 .sheet-screens.photo img{aspect-ratio:auto;object-fit:cover}
 .sheet-screens .lcd-strip{transform:translateY(-4em)}

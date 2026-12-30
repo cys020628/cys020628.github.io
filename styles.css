@@ -45,6 +45,15 @@ a:hover{color:#004f9e}
 .card-foot .more{color:var(--accent);font-weight:600}
 .card:hover .more{text-decoration:underline}
 
+.group-title{margin:48px 0 20px;font-size:21px;line-height:1.4;letter-spacing:-.02em}
+.section-title+.group-title{margin-top:0}
+.project-grid.compact{grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:40px 24px}
+.compact .shots{gap:8px;padding:0 12px}
+.compact .card h3{font-size:18px}
+.compact .card p{font-size:15px}
+.shots-store img{aspect-ratio:9/16}
+.project-grid .card h3 + p{flex-grow:1}
+
 /* 기술 스택 */
 #stack{padding-top:clamp(64px,8vw,96px)}
 .stack{margin:0}
@@ -106,6 +115,10 @@ a:hover{color:#004f9e}
 .case-end div{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 16px;padding-top:12px;border-top:1px solid var(--line)}
 .case-end a{margin-left:-12px}
 .case-end a+a{margin-left:auto;margin-right:-12px}
+
+.detail-shots{display:flex;justify-content:safe center;gap:12px;margin-top:32px;padding:20px;border-radius:16px;background:var(--soft);overflow-x:auto}
+.detail-shots img{flex:none;width:220px;height:auto;border:1px solid var(--line);border-radius:14px}
+.detail-shots.photo img{width:min(100%,420px);border:0}
 
 @media(max-width:760px){
   .case-layout{grid-template-columns:minmax(0,1fr);gap:24px;margin-top:16px}

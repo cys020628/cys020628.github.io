@@ -55,6 +55,7 @@
     } else {
       const images = [...card.querySelectorAll('.shots img')];
       if (card.querySelector('.shots-photo')) box.classList.add('photo');
+      if (card.querySelector('.shots-store')) box.classList.add('store');
       if (images.length > 2) box.classList.add('three');
       box.append(...images.map(img => {
         const button = document.createElement('button');
