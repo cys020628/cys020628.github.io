@@ -46,7 +46,7 @@
     const link = links.get(slug);
     const article = document.createElement('article');
     article.className = 'case-content';
-    for (const id of ['role', 'decisions', 'context', 'links']) {
+    for (const id of ['role', 'decisions', 'context', 'results', 'links']) {
       const section = source.querySelector(`#${id}`);
       if (section) { section.removeAttribute('id'); article.append(section); }
     }
