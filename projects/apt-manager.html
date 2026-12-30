@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>아파트매니저 | 최영석 포트폴리오</title>
+<meta name="description" content="비콘 출퇴근을 지원하는 아파트 근무 관리 앱. 단독으로 신규 개발했습니다.">
+<link rel="canonical" href="https://yseok.dev/projects/apt-manager.html">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="icon" type="image/png" href="../favicon.png">
+<link rel="stylesheet" href="../styles.css?v=20261230d">
+<meta property="og:title" content="아파트매니저 | 최영석 포트폴리오">
+<meta property="og:url" content="https://yseok.dev/projects/apt-manager.html">
+<meta property="og:image" content="https://yseok.dev/assets/og.png">
+</head>
+<body>
+<a class="skip-link" href="#main">본문으로 건너뛰기</a>
+<header class="site-header"><nav class="container nav" aria-label="주요 메뉴"><a class="brand" href="../index.html">최영석</a><div class="nav-links"><a href="../index.html#work">프로젝트</a><a href="mailto:cys020628@naver.com">메일</a></div></nav></header>
+<main id="main" class="detail-main">
+<header class="container detail-hero"><p class="detail-kicker">아바드 · 신규 개발</p><h1>아파트<br>매니저</h1><p class="detail-lead">아파트 현장 근무자의 출퇴근과 근무 일정, 휴가를 관리하는 앱입니다. 신규 앱을 단독으로 개발해 출시했습니다.</p><div class="project-meta"><span>2026.02 — 현재</span><span>Android 1명</span><span>Kotlin · Compose · BLE</span></div></header>
+<div class="container"><div class="detail-shots">
+<img src="../assets/projects/apt-schedule.jpg" width="540" height="960" alt="아파트매니저 근무 일정과 출퇴근 화면" loading="lazy">
+<img src="../assets/projects/apt-history.jpg" width="540" height="960" alt="아파트매니저 출퇴근 이력 화면" loading="lazy">
+<img src="../assets/projects/apt-leave.jpg" width="540" height="960" alt="아파트매니저 연차 신청 화면" loading="lazy">
+</div></div>
+<div class="container case-layout">
+<aside class="case-nav"><p>Project</p><a href="#context">개요</a><a href="#role">담당</a><a href="#results">결과</a><a href="#decisions">문제 해결</a><a href="#links">공개 자료</a></aside>
+<article class="case-content">
+<section id="context"><h2>종이와 지문 대신 앱으로 출퇴근</h2><p>출퇴근 기록, 근무 일정과 당직 확인, 휴가 신청과 결재, 게시판과 알림을 한 앱에서 처리합니다. 출퇴근은 블루투스 비콘으로 근무지에서 하도록 했습니다.</p><div class="case-note"><strong>핵심 제약</strong><p>누구나 쉽게 써야 했고, 버튼을 누르는 시점의 근무지와 근태 상태가 정확해야 했습니다.</p></div></section>
+<section id="role"><h2>담당한 구현</h2><ul><li>신규 앱 설계부터 출시와 업데이트까지 단독 개발</li><li>BLE 비콘 스캔 기반 출퇴근</li><li>근무 캘린더, 휴가 신청·결재, 게시판, 알림(FCM) 화면</li><li>app · core · data · domain · feature 멀티모듈 구조와 MVI</li><li>글자 크기와 색을 토큰으로 관리하는 디자인 시스템</li></ul></section>
+<section id="results"><h2>결과</h2><ul><li>Google Play에 출시해 운영하고 있습니다.</li></ul></section>
+<section id="decisions"><h2>문제 해결</h2><div class="decision"><h3>출퇴근 직전에 다시 확인</h3><dl><dt>문제</dt><dd>화면을 열 때 받아 둔 비콘 정보와 근태 상태를 그대로 쓰면, 버튼을 누를 때는 이미 달라져 있을 수 있었습니다.</dd><dt>해결</dt><dd>출근·퇴근 버튼을 누르면 비콘 정보와 근태 상태를 다시 조회했습니다. 조회 중에는 재클릭을 막고, 상태가 바뀌었으면 안내한 뒤 화면을 갱신합니다.</dd></dl></div><div class="decision"><h3>기능 단위로 나눈 구조</h3><dl><dt>문제</dt><dd>출퇴근, 휴가, 게시판처럼 성격이 다른 기능이 계속 늘었습니다.</dd><dt>해결</dt><dd>멀티모듈로 계층을 나누고, 화면 상태는 MVI로 한 방향에서 바뀌게 정리했습니다.</dd></dl></div><div class="decision"><h3>흩어진 글자 크기를 토큰으로</h3><dl><dt>문제</dt><dd>화면마다 글자 크기와 높이를 따로 지정하면 수정할 곳이 많아졌습니다.</dd><dt>해결</dt><dd>글자 크기와 상단 바 높이를 토큰으로 정하고 공용 컴포넌트에 적용했습니다.</dd></dl></div></section>
+<section id="links"><h2>공개 자료</h2><div class="case-links"><a href="https://play.google.com/store/apps/details?id=com.avad.aptmanagerapp&amp;hl=ko" target="_blank" rel="noopener">Play Store ↗</a><a href="https://aptmgr.co.kr/" target="_blank" rel="noopener">서비스 홈페이지 ↗</a></div></section>
+</article>
+</div>
+<div class="container case-end"><div><a href="../index.html#work">프로젝트 목록으로</a><a href="edufamily-alpha.html">다음 프로젝트: 에듀패밀리 알파 →</a></div></div>
+</main>
+</body>
+</html>

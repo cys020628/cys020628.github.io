@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>에듀패밀리 알파 | 최영석 포트폴리오</title>
+<meta name="description" content="학원 관리자앱과 학부모·학생앱. 두 앱을 Jetpack Compose로 단독 신규 개발했습니다.">
+<link rel="canonical" href="https://yseok.dev/projects/edufamily-alpha.html">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="icon" type="image/png" href="../favicon.png">
+<link rel="stylesheet" href="../styles.css?v=20261230d">
+<meta property="og:title" content="에듀패밀리 알파 | 최영석 포트폴리오">
+<meta property="og:url" content="https://yseok.dev/projects/edufamily-alpha.html">
+<meta property="og:image" content="https://yseok.dev/assets/og.png">
+</head>
+<body>
+<a class="skip-link" href="#main">본문으로 건너뛰기</a>
+<header class="site-header"><nav class="container nav" aria-label="주요 메뉴"><a class="brand" href="../index.html">최영석</a><div class="nav-links"><a href="../index.html#work">프로젝트</a><a href="mailto:cys020628@naver.com">메일</a></div></nav></header>
+<main id="main" class="detail-main">
+<header class="container detail-hero"><p class="detail-kicker">아바드 · 신규 개발</p><h1>에듀패밀리<br>알파</h1><p class="detail-lead">학원 관리자·선생님용 매니저앱과 학부모·학생용 앱입니다. 두 앱을 Jetpack Compose로 단독 신규 개발해 출시했습니다.</p><div class="project-meta"><span>2026.02 — 2026.08</span><span>Android 1명</span><span>Kotlin · Compose · MVI</span></div></header>
+<div class="container"><div class="detail-shots">
+<img src="../assets/projects/alpha-manager-home.jpg" width="540" height="960" alt="에듀패밀리 알파 매니저 홈 화면" loading="lazy">
+<img src="../assets/projects/alpha-manager-class.jpg" width="540" height="960" alt="에듀패밀리 알파 매니저 반 목록 화면" loading="lazy">
+<img src="../assets/projects/alpha-parent-attendance.jpg" width="540" height="960" alt="에듀패밀리 알파 부모앱 출석 현황 화면" loading="lazy">
+</div></div>
+<div class="container case-layout">
+<aside class="case-nav"><p>Project</p><a href="#context">개요</a><a href="#role">담당</a><a href="#results">결과</a><a href="#decisions">문제 해결</a><a href="#links">공개 자료</a></aside>
+<article class="case-content">
+<section id="context"><h2>학원과 가정을 잇는 두 개의 앱</h2><p>매니저앱은 출결, 원생, 반, 수납, 가정통신문을 관리하고, 부모앱은 등하원 알림과 출석 현황, 통신문, 일정, 결제 내역을 보여줍니다.</p></section>
+<section id="role"><h2>담당한 구현</h2><ul><li>매니저앱과 학부모·학생앱 신규 개발</li><li>화면마다 Intent와 상태를 두는 MVI 구조, Repository, Hilt</li><li>Paging3 목록, FCM 알림과 화면 이동</li><li>WebView를 사용하는 게시판·결제 화면과 공통 UI 컴포넌트</li></ul></section>
+<section id="results"><h2>결과</h2><ul><li>두 앱 모두 Google Play에 출시했습니다.</li></ul></section>
+<section id="decisions"><h2>문제 해결</h2><div class="decision"><h3>WebView 강제 종료(SIGSEGV)</h3><dl><dt>문제</dt><dd>Compose가 WebView를 직접 View로 관리하면서, 화면이 바뀌는 순간 렌더링 스레드와 충돌해 앱이 종료됐습니다.</dd><dt>해결</dt><dd>AndroidView에는 FrameLayout만 만들고 WebView는 그 안에 붙이고 떼도록 바꿨습니다. 붙인 뒤에 onResume, 뗄 때 onPause를 호출하고, 해제 전에는 빈 페이지를 먼저 불러옵니다.</dd></dl></div><div class="decision"><h3>당겨서 새로고침이 멈춘 채 남는 문제</h3><dl><dt>문제</dt><dd>로딩 신호가 늦거나 빠지면 새로고침 표시가 중간 상태에 멈췄습니다.</dd><dt>해결</dt><dd>공통 컴포넌트에서 새로고침 상태를 한 번의 요청 단위로 관리하고 반드시 끝나도록 했습니다. 기존 화면의 호출 방식은 그대로 두었습니다.</dd></dl></div></section>
+<section id="links"><h2>공개 자료</h2><div class="case-links"><a href="https://play.google.com/store/apps/details?id=kr.co.avad.hsolution.edu2.manager&amp;hl=ko" target="_blank" rel="noopener">매니저앱 ↗</a><a href="https://play.google.com/store/apps/details?id=kr.co.avad.hsolution.edu2.student&amp;hl=ko" target="_blank" rel="noopener">부모앱 ↗</a></div></section>
+</article>
+</div>
+<div class="container case-end"><div><a href="../index.html#work">프로젝트 목록으로</a><a href="smart-humancare.html">다음 프로젝트: 스마트 휴먼케어 →</a></div></div>
+</main>
+</body>
+</html>
