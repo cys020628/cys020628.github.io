@@ -78,7 +78,24 @@
       if (section) { section.removeAttribute('id'); article.append(section); }
     }
     title.textContent = link.textContent;
-    body.replaceChildren(...[source.querySelector('.detail-lead'), source.querySelector('.project-meta'), screens(link.closest('.card')), article].filter(Boolean));
+    body.replaceChildren(...[source.querySelector('.detail-lead'), source.querySelector('.project-meta'), screens(link.closest('.card')), article, nextButton(slug)].filter(Boolean));
+  }
+
+  // 다음 프로젝트: 시트를 연 채 내용만 바꾼다. 기록은 늘리지 않아 뒤로가기 한 번이면 닫힌다.
+  function nextButton(slug) {
+    const order = [...links.keys()];
+    const next = order[(order.indexOf(slug) + 1) % order.length];
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.className = 'sheet-next';
+    button.textContent = `다음 프로젝트: ${links.get(next).textContent} →`;
+    button.addEventListener('click', async () => {
+      try { history.replaceState(history.state, '', `#${next}`); } catch { /* 주소를 바꿀 수 없어도 내용은 바꾼다 */ }
+      await show(next);
+      // 누른 버튼이 사라지므로 초점을 닫기 버튼으로 옮긴다
+      if (current === next) sheet.querySelector('.sheet-close').focus({ preventScroll: true });
+    });
+    return button;
   }
 
   async function show(slug) {
