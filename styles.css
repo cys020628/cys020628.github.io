@@ -20,6 +20,9 @@ a:hover{color:#004f9e}
 .contact a.github{border-color:var(--ink);background:var(--ink);color:#fff}
 .contact a.github:hover{background:#3a3a3c;color:#fff}
 .contact svg{flex:none;width:20px;height:20px}
+.jump{display:flex;flex-wrap:wrap;gap:0 24px;margin-top:12px}
+.jump a{display:inline-flex;align-items:center;min-height:44px;color:var(--sub);font-size:15px;font-weight:600;text-decoration:none}
+.jump a:hover{color:var(--ink);text-decoration:underline}
 .site-footer a,.site-header a,.case-end a{display:inline-flex;align-items:center;min-height:48px;padding:0 12px;font-weight:500}
 .section-title{margin:0 0 20px;font-size:15px;font-weight:600;color:var(--sub)}
 
@@ -36,6 +39,8 @@ a:hover{color:#004f9e}
 .card h3 a:focus-visible{outline:none}
 .card h3 a:focus-visible::after{outline:3px solid var(--accent);outline-offset:6px}
 .card p{margin:0;flex-grow:1;color:var(--sub);text-wrap:pretty}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0;padding:0;list-style:none}
+.tags li{padding:2px 10px;border-radius:8px;background:var(--soft);font-size:13px;font-weight:500}
 .card-foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 16px;font-size:14px;color:var(--sub)}
 .card-foot .more{color:var(--accent);font-weight:600}
 .card:hover .more{text-decoration:underline}
@@ -47,13 +52,18 @@ a:hover{color:#004f9e}
 .stack dt{flex:0 0 160px;font-size:14px;color:var(--sub)}
 .stack dd{flex:1 1 260px;min-width:0;margin:0;font-size:15px}
 
+#stack,#career{scroll-margin-top:calc(24px - clamp(64px,8vw,96px))}
+
 /* 경력 */
 #career{padding-top:clamp(64px,8vw,96px)}
 .career{margin:0;padding:0;list-style:none}
-.career li{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 24px;padding:18px 0;border-top:1px solid var(--line)}
+.career>li{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 24px;padding:18px 0;border-top:1px solid var(--line)}
 .career .period{flex:0 0 160px;font-size:14px;color:var(--sub);font-variant-numeric:tabular-nums}
 .career h3{flex:1 1 260px;min-width:0;margin:0;font-size:17px;font-weight:600;line-height:1.5}
 .career p{flex:1 1 260px;min-width:0;margin:0;font-size:15px;color:var(--sub)}
+.career-detail{flex:0 0 100%;min-width:0;padding-left:184px}
+.career-detail .bullets{list-style:disc;margin:8px 0 0;padding-left:18px;font-size:15px;color:var(--sub)}
+@media(max-width:760px){.career-detail{padding-left:0}}
 
 .site-footer{padding-block:48px 56px}
 .site-footer div{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 24px;padding-top:20px;border-top:1px solid var(--line);font-size:14px;color:var(--sub)}
@@ -93,8 +103,9 @@ a:hover{color:#004f9e}
 .case-links{display:flex;flex-wrap:wrap;column-gap:24px}
 .case-links a{display:inline-flex;align-items:center;min-height:48px;font-weight:500}
 .case-end{padding-block:0 56px}
-.case-end div{padding-top:12px;border-top:1px solid var(--line)}
+.case-end div{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 16px;padding-top:12px;border-top:1px solid var(--line)}
 .case-end a{margin-left:-12px}
+.case-end a+a{margin-left:auto;margin-right:-12px}
 
 @media(max-width:760px){
   .case-layout{grid-template-columns:minmax(0,1fr);gap:24px;margin-top:16px}
