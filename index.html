@@ -16,9 +16,9 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" type="image/png" href="favicon.png">
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-  <link rel="stylesheet" href="styles.css?v=20261230">
-  <link rel="stylesheet" href="motion.css?v=20261230">
-  <link rel="stylesheet" href="sheet.css?v=20261230">
+  <link rel="stylesheet" href="styles.css?v=20261230c">
+  <link rel="stylesheet" href="motion.css?v=20261230c">
+  <link rel="stylesheet" href="sheet.css?v=20261230c">
   <script>if(!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('motion')</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"최영석","jobTitle":"Android Developer","url":"https://yseok.dev/","sameAs":["https://github.com/cys020628"]}</script>
 </head>
@@ -42,6 +42,11 @@
         <a href="https://www.linkedin.com/in/" target="_blank" rel="noopener">LinkedIn</a>
         -->
       </nav>
+      <nav class="jump" aria-label="바로가기">
+        <a href="#work">프로젝트</a>
+        <a href="#stack">기술 스택</a>
+        <a href="#career">경력</a>
+      </nav>
       </div>
       <img class="profile" src="assets/profile.jpg" width="360" height="360" alt="최영석 프로필 사진">
       </div>
@@ -52,12 +57,13 @@
       <div class="project-grid">
         <article class="card">
           <div class="shots">
-            <img src="assets/projects/mostep-mat.png?v=20261230" width="182" height="383" alt="Mostep 매트 연결 화면">
-            <img src="assets/projects/mostep-home.png?v=20261230" width="182" height="383" alt="Mostep 홈 화면">
-            <img src="assets/projects/mostep-result.png?v=20261230" width="182" height="383" alt="Mostep 운동 결과 화면">
+            <img src="assets/projects/mostep-mat.png?v=20261230c" width="182" height="383" alt="Mostep 매트 연결 화면">
+            <img src="assets/projects/mostep-home.png?v=20261230c" width="182" height="383" alt="Mostep 홈 화면">
+            <img src="assets/projects/mostep-result.png?v=20261230c" width="182" height="383" alt="Mostep 운동 결과 화면">
           </div>
           <h3><a href="projects/mostep.html">Mostep</a></h3>
           <p>BLE 전자매트와 연동하는 치매 예방 운동 앱(국책 과제). UI 레이아웃, 그래프 모듈, API 연동을 맡았습니다.</p>
+          <ul class="tags" aria-label="사용 기술"><li>BLE</li><li>Kotlin</li><li>Java</li></ul>
           <div class="card-foot"><span>(주)한기술, 2022.06 – 2023.12</span><span class="more" aria-hidden="true">자세히 보기</span></div>
         </article>
 
@@ -68,6 +74,7 @@
           </div>
           <h3><a href="projects/pickforme.html">픽포미</a></h3>
           <p>시각장애인을 위한 AI 쇼핑 앱. TalkBack 접근성과 앱 구조 개발에 참여했습니다.</p>
+          <ul class="tags" aria-label="사용 기술"><li>TalkBack</li><li>MVI</li><li>Hilt</li></ul>
           <div class="card-foot"><span>Sigongan 출시 앱, 사이드 프로젝트 약 3개월</span><span class="more" aria-hidden="true">자세히 보기</span></div>
         </article>
 
@@ -86,6 +93,7 @@
           </div>
           <h3><a href="projects/elevator-lcd.html">엘리베이터 LCD</a></h3>
           <p>GS타워 터치 LCD. Serial 패킷 분석과 실시간 층 표시를 맡았습니다.</p>
+          <ul class="tags" aria-label="사용 기술"><li>Serial</li><li>Java</li><li>Kotlin</li></ul>
           <div class="card-foot"><span>(주)한기술, 2022.06 – 2023.12</span><span class="more" aria-hidden="true">자세히 보기</span></div>
         </article>
 
@@ -96,6 +104,7 @@
           </div>
           <h3><a href="projects/sooum.html">Sooum</a></h3>
           <p>카드형 익명 커뮤니티. 요청 제한(429) 재시도, 토큰 갱신, 알림 화면 오류를 개선했습니다.</p>
+          <ul class="tags" aria-label="사용 기술"><li>Compose</li><li>Paging3</li><li>Kotlin</li></ul>
           <div class="card-foot"><span>사이드 프로젝트 2025.02 – 05, iOS 버전 화면</span><span class="more" aria-hidden="true">자세히 보기</span></div>
         </article>
       </div>
@@ -119,7 +128,15 @@
         <li>
           <span class="period">2025.05 – 현재</span>
           <h3>아바드</h3>
-          <p>Android 개발 담당. 에듀패밀리, 안심서비스, 스마트 휴먼케어, 지트 등 Android 앱을 총괄하고 아파트 매니저를 신규 개발하고 있습니다. Java·XML 코드와 Compose, MVI, 클린 아키텍처를 함께 다루며, 공부한 것을 실무에 적용하고 있습니다.</p>
+          <p>Android 개발 담당</p>
+          <div class="career-detail">
+            <ul class="tags" aria-label="담당 앱"><li>에듀패밀리</li><li>안심서비스</li><li>스마트 휴먼케어</li><li>지트</li></ul>
+            <ul class="bullets">
+              <li>위 앱을 비롯한 Android 앱 총괄</li>
+              <li>아파트 매니저 신규 개발</li>
+              <li>Java·XML 코드와 Compose, MVI, 클린 아키텍처를 함께 다루며 공부한 것을 실무에 적용</li>
+            </ul>
+          </div>
         </li>
         <li>
           <span class="period">2024.09 – 2025.03</span>
@@ -150,7 +167,7 @@
     <div class="sheet-head"><h2 id="sheet-title"></h2><button class="sheet-close" type="button" autofocus>닫기</button></div>
     <div class="sheet-body"></div>
   </dialog>
-  <script src="motion.js?v=20261230" onerror="document.documentElement.classList.remove('motion')"></script>
-  <script src="sheet.js?v=20261230"></script>
+  <script src="motion.js?v=20261230c" onerror="document.documentElement.classList.remove('motion')"></script>
+  <script src="sheet.js?v=20261230c"></script>
 </body>
 </html>
