@@ -23,6 +23,25 @@
     return texts.get(slug);
   }
 
+  // 크게 보기: 시트 위에 한 겹 더 띄운다. 닫기 버튼, 아무 곳이나 누르기, Esc 로 닫힌다.
+  const zoom = document.createElement('dialog');
+  zoom.className = 'zoom';
+  const zoomImage = document.createElement('img');
+  const zoomClose = document.createElement('button');
+  zoomClose.type = 'button';
+  zoomClose.className = 'zoom-close';
+  zoomClose.textContent = '닫기';
+  zoom.append(zoomImage, zoomClose);
+  document.body.append(zoom);
+  zoom.addEventListener('click', () => zoom.close());
+
+  function enlarge(img) {
+    zoomImage.src = img.currentSrc || img.src;
+    zoomImage.alt = img.alt;
+    zoom.setAttribute('aria-label', img.alt);
+    zoom.showModal();
+  }
+
   function screens(card) {
     const box = document.createElement('div');
     box.className = 'sheet-screens';
@@ -37,7 +56,15 @@
       const images = [...card.querySelectorAll('.shots img')];
       if (card.querySelector('.shots-photo')) box.classList.add('photo');
       if (images.length > 2) box.classList.add('three');
-      box.append(...images.map(img => img.cloneNode()));
+      box.append(...images.map(img => {
+        const button = document.createElement('button');
+        button.type = 'button';
+        button.className = 'shot-zoom';
+        button.setAttribute('aria-label', `${img.alt} 크게 보기`);
+        button.append(img.cloneNode());
+        button.addEventListener('click', () => enlarge(img));
+        return button;
+      }));
     }
     return box;
   }
@@ -46,7 +73,7 @@
     const link = links.get(slug);
     const article = document.createElement('article');
     article.className = 'case-content';
-    for (const id of ['role', 'decisions', 'context', 'results', 'links']) {
+    for (const id of ['context', 'role', 'results', 'decisions', 'links']) {
       const section = source.querySelector(`#${id}`);
       if (section) { section.removeAttribute('id'); article.append(section); }
     }
@@ -88,6 +115,7 @@
 
   function hide() {
     wanted = null;
+    if (zoom.open) zoom.close();
     if (!current || !sheet.classList.contains('shown')) return;
     sheet.classList.remove('shown', 'dragging');
     sheet.style.transform = '';
