@@ -16,9 +16,9 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" type="image/png" href="favicon.png">
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-  <link rel="stylesheet" href="styles.css?v=20261230c">
-  <link rel="stylesheet" href="motion.css?v=20261230c">
-  <link rel="stylesheet" href="sheet.css?v=20261230c">
+  <link rel="stylesheet" href="styles.css?v=20261230d">
+  <link rel="stylesheet" href="motion.css?v=20261230d">
+  <link rel="stylesheet" href="sheet.css?v=20261230d">
   <script>if(!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('motion')</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"최영석","jobTitle":"Android Developer","url":"https://yseok.dev/","sameAs":["https://github.com/cys020628"]}</script>
 </head>
@@ -54,12 +54,99 @@
 
     <section id="work" aria-labelledby="work-title">
       <h2 id="work-title" class="section-title">프로젝트</h2>
+      <h3 class="group-title">아바드 · 신규 개발</h3>
+      <div class="project-grid">
+        <article class="card">
+          <div class="shots shots-store">
+            <img src="assets/projects/apt-schedule.jpg" width="540" height="960" alt="아파트매니저 근무 일정과 출퇴근 화면" loading="lazy">
+            <img src="assets/projects/apt-history.jpg" width="540" height="960" alt="아파트매니저 출퇴근 이력 화면" loading="lazy">
+            <img src="assets/projects/apt-leave.jpg" width="540" height="960" alt="아파트매니저 연차 신청 화면" loading="lazy">
+          </div>
+          <h3><a href="projects/apt-manager.html">아파트매니저</a></h3>
+          <p>BLE 비콘으로 근무지에서 출퇴근하는 근무 관리 앱. 단독으로 신규 개발했습니다.</p>
+          <ul class="tags" aria-label="사용 기술"><li>BLE</li><li>Compose</li><li>Multi-module</li></ul>
+          <div class="card-foot"><span>아바드, 2026.02 – 현재</span><span class="more" aria-hidden="true">자세히 보기</span></div>
+        </article>
+
+        <article class="card">
+          <div class="shots shots-store">
+            <img src="assets/projects/alpha-manager-home.jpg" width="540" height="960" alt="에듀패밀리 알파 매니저 홈 화면" loading="lazy">
+            <img src="assets/projects/alpha-manager-class.jpg" width="540" height="960" alt="에듀패밀리 알파 매니저 반 목록 화면" loading="lazy">
+            <img src="assets/projects/alpha-parent-attendance.jpg" width="540" height="960" alt="에듀패밀리 알파 부모앱 출석 현황 화면" loading="lazy">
+          </div>
+          <h3><a href="projects/edufamily-alpha.html">에듀패밀리 알파</a></h3>
+          <p>학원 매니저앱과 학부모·학생앱. 두 앱을 Compose로 단독 신규 개발했습니다.</p>
+          <ul class="tags" aria-label="사용 기술"><li>Compose</li><li>MVI</li><li>Paging3</li></ul>
+          <div class="card-foot"><span>아바드, 2026.02 – 08</span><span class="more" aria-hidden="true">자세히 보기</span></div>
+        </article>
+      </div>
+      <h3 class="group-title">아바드 · 유지보수와 기능 추가</h3>
+      <div class="project-grid compact">
+        <article class="card">
+          <div class="shots shots-photo">
+            <img src="assets/projects/humancare-device.jpg" width="840" height="630" alt="AIoT 안심폰 단말 화면" loading="lazy">
+          </div>
+          <h3><a href="projects/smart-humancare.html">스마트 휴먼케어</a></h3>
+          <p>어르신 돌봄 단말 앱. 스마트 체중계 BLE 연동과 건강기록 화면을 더했습니다.</p>
+          <ul class="tags" aria-label="사용 기술"><li>BLE</li><li>Java</li><li>TTS</li></ul>
+          <div class="card-foot"><span>아바드, 유지보수·기능 추가</span><span class="more" aria-hidden="true">자세히 보기</span></div>
+        </article>
+
+        <article class="card">
+          <div class="shots shots-store">
+            <img src="assets/projects/ef-parent-news.jpg" width="540" height="960" alt="에듀패밀리 부모앱 소식 화면" loading="lazy">
+            <img src="assets/projects/ef-manager-notice.jpg" width="540" height="960" alt="에듀패밀리 매니저앱 가정통신문 화면" loading="lazy">
+            <img src="assets/projects/ef-parent-level.jpg" width="540" height="960" alt="에듀패밀리 부모앱 레벨 정보 화면" loading="lazy">
+          </div>
+          <h3><a href="projects/edufamily.html">에듀패밀리</a></h3>
+          <p>부모앱 다운로드 50만+ 학원 서비스. 차량·수납 기능을 더하고 유지보수합니다.</p>
+          <ul class="tags" aria-label="사용 기술"><li>Java</li><li>XML</li><li>BLE</li></ul>
+          <div class="card-foot"><span>아바드, 유지보수·기능 추가</span><span class="more" aria-hidden="true">자세히 보기</span></div>
+        </article>
+
+        <article class="card">
+          <div class="shots shots-store">
+            <img src="assets/projects/jeet-student.jpg" width="540" height="960" alt="지트 학부모·학생앱 홈 화면" loading="lazy">
+            <img src="assets/projects/jeet-manager.jpg" width="540" height="960" alt="지트 관리자앱 홈 화면" loading="lazy">
+            <img src="assets/projects/jeet-bus.jpg" width="540" height="960" alt="지트 차량기사앱 운행 정보 화면" loading="lazy">
+          </div>
+          <h3><a href="projects/jeet.html">지트</a></h3>
+          <p>학원 학부모·학생앱, 관리자앱, 차량기사앱. 예약·상담 흐름을 개선하고 기능을 더했습니다.</p>
+          <ul class="tags" aria-label="사용 기술"><li>Java</li><li>Retrofit</li><li>FCM</li></ul>
+          <div class="card-foot"><span>아바드, 유지보수·기능 추가</span><span class="more" aria-hidden="true">자세히 보기</span></div>
+        </article>
+
+        <article class="card">
+          <div class="shots shots-store">
+            <img src="assets/projects/ansim-guardian-detail.jpg" width="540" height="960" alt="안심패밀리 보호자앱 대상자 활동 정보 화면" loading="lazy">
+            <img src="assets/projects/ansim-guardian-graph.jpg" width="540" height="960" alt="안심패밀리 보호자앱 활동 그래프 화면" loading="lazy">
+            <img src="assets/projects/ansim-elder-kiosk.jpg" width="540" height="960" alt="안심패밀리 대상자앱 키오스크 연습 화면" loading="lazy">
+          </div>
+          <h3><a href="projects/ansimfamily.html">안심패밀리</a></h3>
+          <p>가족의 활동 상태를 확인하는 보호자앱과 대상자앱. 정책 대응과 유지보수를 합니다.</p>
+          <ul class="tags" aria-label="사용 기술"><li>Java</li><li>FCM</li><li>Kakao Maps</li></ul>
+          <div class="card-foot"><span>아바드, 유지보수·기능 추가</span><span class="more" aria-hidden="true">자세히 보기</span></div>
+        </article>
+
+        <article class="card">
+          <div class="shots shots-store">
+            <img src="assets/projects/moaba-coupon.jpg" width="540" height="960" alt="모아바 쿠폰 카드 화면" loading="lazy">
+            <img src="assets/projects/moim-menu.jpg" width="540" height="960" alt="모임패밀리 모임 메뉴 화면" loading="lazy">
+            <img src="assets/projects/moim-dday.jpg" width="540" height="960" alt="모임패밀리 일정 D-day 화면" loading="lazy">
+          </div>
+          <h3><a href="projects/moaba-moim.html">모아바 · 모임패밀리</a></h3>
+          <p>쿠폰 앱과 모임 앱. 최신 Android 대응과 오류 수정을 맡았습니다.</p>
+          <ul class="tags" aria-label="사용 기술"><li>Java</li><li>Kotlin</li><li>SDK 36</li></ul>
+          <div class="card-foot"><span>아바드, 유지보수·기능 추가</span><span class="more" aria-hidden="true">자세히 보기</span></div>
+        </article>
+      </div>
+      <h3 class="group-title">이전 프로젝트와 사이드 프로젝트</h3>
       <div class="project-grid">
         <article class="card">
           <div class="shots">
-            <img src="assets/projects/mostep-mat.png?v=20261230c" width="182" height="383" alt="Mostep 매트 연결 화면">
-            <img src="assets/projects/mostep-home.png?v=20261230c" width="182" height="383" alt="Mostep 홈 화면">
-            <img src="assets/projects/mostep-result.png?v=20261230c" width="182" height="383" alt="Mostep 운동 결과 화면">
+            <img src="assets/projects/mostep-mat.png?v=20261230d" width="182" height="383" alt="Mostep 매트 연결 화면">
+            <img src="assets/projects/mostep-home.png?v=20261230d" width="182" height="383" alt="Mostep 홈 화면">
+            <img src="assets/projects/mostep-result.png?v=20261230d" width="182" height="383" alt="Mostep 운동 결과 화면">
           </div>
           <h3><a href="projects/mostep.html">Mostep</a></h3>
           <p>BLE 전자매트와 연동하는 치매 예방 운동 앱(국책 과제). UI 레이아웃, 그래프 모듈, API 연동을 맡았습니다.</p>
@@ -131,10 +218,10 @@
           <h3>아바드</h3>
           <p>Android 개발 담당</p>
           <div class="career-detail">
-            <ul class="tags" aria-label="담당 앱"><li>에듀패밀리</li><li>안심서비스</li><li>스마트 휴먼케어</li><li>지트</li></ul>
+            <ul class="tags" aria-label="담당 앱"><li>아파트매니저</li><li>에듀패밀리 알파</li><li>에듀패밀리</li><li>지트</li><li>안심패밀리</li><li>스마트 휴먼케어</li><li>모아바</li><li>모임패밀리</li></ul>
             <ul class="bullets">
-              <li>위 앱을 비롯한 Android 앱 총괄</li>
-              <li>아파트 매니저 신규 개발</li>
+              <li>아파트매니저, 에듀패밀리 알파(매니저·부모앱) 단독 신규 개발</li>
+              <li>에듀패밀리, 지트, 안심패밀리, 스마트 휴먼케어 등 운영 앱 유지보수와 기능 추가</li>
               <li>Java·XML 코드와 Compose, MVI, 클린 아키텍처를 함께 다루며 공부한 것을 실무에 적용</li>
             </ul>
           </div>
@@ -168,7 +255,7 @@
     <div class="sheet-head"><h2 id="sheet-title"></h2><button class="sheet-close" type="button" autofocus>닫기</button></div>
     <div class="sheet-body"></div>
   </dialog>
-  <script src="motion.js?v=20261230c" onerror="document.documentElement.classList.remove('motion')"></script>
-  <script src="sheet.js?v=20261230c"></script>
+  <script src="motion.js?v=20261230d" onerror="document.documentElement.classList.remove('motion')"></script>
+  <script src="sheet.js?v=20261230d"></script>
 </body>
 </html>

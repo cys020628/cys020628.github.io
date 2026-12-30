@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>에듀패밀리 | 최영석 포트폴리오</title>
+<meta name="description" content="학원 관리 서비스의 부모앱, 매니저앱, 출결 입력 앱 유지보수와 기능 추가.">
+<link rel="canonical" href="https://yseok.dev/projects/edufamily.html">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="icon" type="image/png" href="../favicon.png">
+<link rel="stylesheet" href="../styles.css?v=20261230d">
+<meta property="og:title" content="에듀패밀리 | 최영석 포트폴리오">
+<meta property="og:url" content="https://yseok.dev/projects/edufamily.html">
+<meta property="og:image" content="https://yseok.dev/assets/og.png">
+</head>
+<body>
+<a class="skip-link" href="#main">본문으로 건너뛰기</a>
+<header class="site-header"><nav class="container nav" aria-label="주요 메뉴"><a class="brand" href="../index.html">최영석</a><div class="nav-links"><a href="../index.html#work">프로젝트</a><a href="mailto:cys020628@naver.com">메일</a></div></nav></header>
+<main id="main" class="detail-main">
+<header class="container detail-hero"><p class="detail-kicker">아바드 · 유지보수와 기능 추가</p><h1>에듀패밀리</h1><p class="detail-lead">학원 관리 서비스 에듀패밀리의 부모앱, 매니저앱, 출결 입력 앱입니다. 부모앱은 Google Play 누적 다운로드 50만 회 이상인 서비스입니다.</p><div class="project-meta"><span>아바드</span><span>Java · XML · BLE</span></div></header>
+<div class="container"><div class="detail-shots">
+<img src="../assets/projects/ef-parent-news.jpg" width="540" height="960" alt="에듀패밀리 부모앱 소식 화면" loading="lazy">
+<img src="../assets/projects/ef-manager-notice.jpg" width="540" height="960" alt="에듀패밀리 매니저앱 가정통신문 화면" loading="lazy">
+<img src="../assets/projects/ef-parent-level.jpg" width="540" height="960" alt="에듀패밀리 부모앱 레벨 정보 화면" loading="lazy">
+</div></div>
+<div class="container case-layout">
+<aside class="case-nav"><p>Project</p><a href="#context">개요</a><a href="#role">담당</a><a href="#results">결과</a><a href="#decisions">문제 해결</a><a href="#links">공개 자료</a></aside>
+<article class="case-content">
+<section id="context"><h2>오래 운영해 온 학원 서비스</h2><p>출결 알림, 가정통신문, 소식과 앨범, 수납, 차량 운행까지 학원 운영과 학부모 소통을 다룹니다.</p></section>
+<section id="role"><h2>담당한 구현</h2><ul><li>매니저앱: 차량관리(차량 정보, 시간표, 특이사항), 수납관리 개편, 일정 공개 대상과 필터</li><li>매니저앱: 동영상 업로드 진행률 알림, 폴더블·태블릿 화면 대응</li><li>부모앱: 수납 이력과 차량 운행 조회, 결제 앱 전환 안정화, 비콘 출석 인증 개선</li><li>Android 16 대응(edge-to-edge, 뒤로가기)</li><li>기존 Java·XML 매니저앱의 Compose 전환 작업 진행 중</li></ul></section>
+<section id="results"><h2>결과</h2><ul><li>부모앱, 매니저앱, 출결 입력 앱을 Google Play에서 운영하고 있습니다.</li></ul></section>
+<section id="decisions"><h2>문제 해결</h2><div class="decision"><h3>배포 빌드에서만 실패하는 요청</h3><dl><dt>문제</dt><dd>비콘 출석과 결제 요청이 난독화한 배포 빌드에서만 실패했습니다.</dd><dt>해결</dt><dd>서버와 주고받는 데이터 형태가 난독화로 바뀌지 않도록 보존 규칙을 맞췄습니다.</dd></dl></div><div class="decision"><h3>긴 업로드를 끊기지 않게</h3><dl><dt>문제</dt><dd>동영상 업로드는 오래 걸리고, 진행 상황을 알기 어려웠습니다.</dd><dt>해결</dt><dd>업로드를 포그라운드 서비스로 옮기고 진행률을 알림으로 보여줬습니다.</dd></dl></div></section>
+<section id="links"><h2>공개 자료</h2><div class="case-links"><a href="https://play.google.com/store/apps/details?id=kr.co.avad.hsolution.edu&amp;hl=ko" target="_blank" rel="noopener">부모앱 ↗</a><a href="https://play.google.com/store/apps/details?id=kr.co.avad.hsolution.edu.manager&amp;hl=ko" target="_blank" rel="noopener">매니저앱 ↗</a><a href="https://play.google.com/store/apps/details?id=kr.co.avad.hsolution.edu.attendance&amp;hl=ko" target="_blank" rel="noopener">출결 입력 앱 ↗</a></div></section>
+</article>
+</div>
+<div class="container case-end"><div><a href="../index.html#work">프로젝트 목록으로</a><a href="jeet.html">다음 프로젝트: 지트 →</a></div></div>
+</main>
+</body>
+</html>
